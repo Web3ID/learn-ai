@@ -152,5 +152,8 @@ Learning AI today is not just about understanding machine learning models. It is
 2. [Build Multi Agent with Evonic](https://evonic.dev/)
 
 
+## Free LLM resources 
+1. [Free LLM API from any provider with limit](https://github.com/cheahjs/free-llm-api-resources)
+
 
 
