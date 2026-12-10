@@ -153,7 +153,7 @@ Learning AI today is not just about understanding machine learning models. It is
 
 
 ## Free LLM resources 
-1. [Free LLM API from any provider with limit](https://github.com/cheahjs/free-llm-api-resources)
+1. [Free LLM API from any provider with limit](https://github.com/mnfst/awesome-free-llm-apis)
 
 
 
